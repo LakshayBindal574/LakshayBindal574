@@ -92,13 +92,13 @@
 
 ---
 
-## 📈 Contribution Graph
+<!-- ## 📈 Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshayBindal574&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
----
+--- -->
 
 ## 🐍 Contribution Snake
 
