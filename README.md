@@ -59,6 +59,9 @@
   <a href="https://www.codechef.com/users/laksh_bindal22" target="_blank">
   <img src="https://img.shields.io/badge/CodeChef-laksh__bindal22-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Profile" />
 </a>
+  <a href="https://takeuforward.org/profile/lakshaybindal_22" target="_blank">
+  <img src="https://img.shields.io/badge/TakeUForward-lakshaybindal__22-327CF6?style=for-the-badge&logoColor=white" alt="takeUforward Profile" />
+</a>
 </p>
 
 ---
