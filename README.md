@@ -94,7 +94,13 @@
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshayBindal574&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <a href="https://github.com/LakshayBindal574">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=LakshayBindal574&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+      alt="Lakshay's GitHub Activity Graph"
+      width="100%"
+    />
+  </a>
 </p>
 
 
