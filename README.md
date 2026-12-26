@@ -2,10 +2,10 @@
 <h3 align="center">Software Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=00BFFF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Python+Developer;Java+Developer;System+Design+Learner;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=00BFFF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Java+Developer;Backend+Developer;System+Design+Learner;Always+Learning+New+Things" />
 </p>
 
----
+
 
 ## 🙋‍♂️ About Me
 
@@ -21,7 +21,6 @@
 
 <br clear="right"/>
 
----
 
 ## 🌐 Connect With Me
 
@@ -37,7 +36,6 @@
   </a>
 </p>
 
----
 
 ## 🏆 Coding Profiles
 
@@ -64,14 +62,14 @@
 </a>
 </p>
 
----
+
 
 ## 📈 LeetCode Stats
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/LakshayBindal_22?theme=dark&font=Poppins&ext=contest" alt="LeetCode Stats" />
 </p>
----
+
 
 <h2 align="center">💻 Tech Stack & Tools</h2>
 
@@ -84,7 +82,6 @@
 </p>
 
 
----
 
 
 ## 📊 GitHub Stats & Streak
@@ -93,15 +90,13 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=LakshayBindal574&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
 
-<!-- ## 📈 Contribution Graph
+## 📈 Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshayBindal574&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
---- -->
 
 ## 🐍 Contribution Snake
 
@@ -109,7 +104,7 @@
   <img src="https://raw.githubusercontent.com/LakshayBindal574/LakshayBindal574/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
 
----
+
 
 ## 📚 Current Learning
 
